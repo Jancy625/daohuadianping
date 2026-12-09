@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-i+HX2MtHD21+Eom1j/z02flViwOvRcsAYDXUrmAxab0='; style-src 'unsafe-inline'; img-src data: blob: 'self'; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-l0IszFF461kxenS40WXpsVBg42fgwALbvdY14mVCspM='; style-src 'unsafe-inline'; img-src data: blob: 'self'; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="逐梦刀画客户中心 v2：由 19群-38期 Excel 归档数据驱动，提供学员画像、成长档案与个性化点评工作台。数据仅保存在本机。">
 <meta name="color-scheme" content="light">
@@ -35,6 +35,8 @@ select{border:1px solid var(--line);border-radius:9px;padding:9px 12px;backgroun
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .crm-band{padding:20px 0;border-top:1px solid var(--line);margin-top:20px}.crm-band h2,.crm-band h3{margin-bottom:12px}.crm-band>.row{margin:12px 0}.crm-modal{position:fixed;inset:0;background:#30273566;z-index:70;display:grid;place-items:center;padding:16px}.crm-modal-body{width:min(650px,100%);max-height:90vh;overflow:auto;background:var(--white);padding:24px;border-radius:8px}.crm-modal-body h2{font-size:20px}.crm-field{display:flex;flex-direction:column;gap:5px;margin:12px 0;font-size:13px}.crm-field input,.crm-field textarea,.crm-band input{border:1px solid var(--line);padding:9px 11px;border-radius:5px;background:var(--white);color:var(--ink);min-width:0}.crm-field textarea{min-height:110px}.crm-upload-preview{display:block;max-width:100%;max-height:320px;object-fit:contain;margin:12px auto}.crm-task{padding:14px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.work-img img,.work-img.tall img{object-fit:contain;background:#f0f3f1}.crm-band p,.crm-modal-body p{overflow-wrap:anywhere}.crm-modal-body .row{gap:10px}.crm-modal-body input[type=checkbox]{width:18px;height:18px;flex-shrink:0}.crm-band button,.crm-modal button{border-radius:6px}.crm-band [hidden],.crm-modal [hidden]{display:none!important}@media(max-width:760px){.crm-modal{padding:8px}.crm-modal-body{padding:16px}.crm-task .between{align-items:flex-start;flex-wrap:wrap}.crm-band>.row{flex-wrap:wrap}.crm-band input{max-width:100%}}
 .topbar{gap:12px;flex-wrap:wrap}.top-actions{min-width:0;flex-wrap:wrap}.top-actions .btn{flex-shrink:0;white-space:nowrap}.demo-note{overflow-wrap:anywhere}.breadcrumb{min-width:100px}.brandname,.brand-en{letter-spacing:0!important}@media(max-width:760px){.top-actions{width:100%}.top-actions .demo-note{flex:1;min-width:0}.top-actions .btn{min-width:90px}}
+.crm-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px;margin:12px 0}.crm-filters input,.crm-filters select{width:100%}.crm-filters>.row{align-self:end;margin:12px 0}.crm-summary{font-size:13px;color:#43665b;padding:12px 0}.crm-workspace>.between{gap:12px;flex-wrap:wrap}.crm-table-scroll{max-width:100%;overflow:auto;border:1px solid var(--line);margin:14px 0}.crm-work-table,.crm-import-table{border-collapse:collapse;width:100%;font-size:13px;min-width:900px}.crm-work-table th,.crm-work-table td,.crm-import-table th,.crm-import-table td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;overflow-wrap:anywhere;max-width:260px}.crm-work-table th,.crm-import-table th{background:#eeeaf1;font-size:12px;white-space:nowrap}.crm-thumb{width:84px;height:70px;object-fit:contain;background:#f0f3f1;display:block}.crm-code{display:block;color:var(--muted);font-size:11px;word-break:break-all}.crm-pagination{gap:12px}.crm-task.overdue{border-left:3px solid #a66b36;padding-left:12px;background:#fff8ee}.crm-import-modal{width:min(1060px,100%)}.crm-import-preview{min-width:0}.crm-import-text{white-space:pre-wrap;max-height:200px}.crm-import-modal .crm-table-scroll{max-height:350px}.crm-import-modal>input{max-width:100%;margin:12px 0}.crm-import-modal .row{flex-wrap:wrap}@media(max-width:760px){.crm-filters{grid-template-columns:1fr 1fr}.crm-pagination{flex-wrap:wrap}.crm-work-table,.crm-import-table{font-size:12px;min-width:800px}}@media(max-width:420px){.crm-filters{grid-template-columns:1fr}.crm-workspace h1{font-size:24px}}
+.crm-filter-details>summary{cursor:pointer;color:var(--purple);font-size:13px;padding:8px 0}@media(max-width:760px){.crm-work-table{min-width:0;display:block}.crm-work-table thead{display:none}.crm-work-table tbody{display:block}.crm-work-table tr{display:grid;grid-template-columns:92px minmax(0,1fr);gap:5px 10px;padding:12px 8px;border-bottom:1px solid var(--line)}.crm-work-table td{display:block;max-width:none;padding:0;border:0;min-width:0}.crm-work-table td:first-child{grid-column:1;grid-row:1 / span 3}.crm-work-table td:nth-child(2),.crm-work-table td:nth-child(3),.crm-work-table td:nth-child(4){grid-column:2}.crm-work-table td:nth-child(5),.crm-work-table td:nth-child(6),.crm-work-table td:nth-child(7){grid-column:1 / -1}.crm-work-table td:nth-child(5):before{content:'收图：';color:var(--muted)}.crm-work-table td:nth-child(6):before{content:'服务老师：';color:var(--muted)}.crm-work-table td:nth-child(7){padding-top:6px}.crm-work-table .pill{white-space:normal}.crm-thumb{width:84px;height:80px}}
 
 </style>
 </head>
@@ -443,6 +445,7 @@ function route() {
   const p = location.hash.replace(/^#\/?/, '').split('/');
   if (p[0] === 'review') return { view: 'review', studentId: student(p[1]) ? p[1] : defaultStudentId(), workId: p[2] || null };
   if (p[0] === 'drafts') return { view: 'drafts' };
+  if (p[0] === 'worklist') return {view:'worklist'};
   if (p[0] === 'followups') return {view:'followups'};
   if (p[0] === 'data') return {view:'data'};
   const sid = student(p[1]) ? p[1] : defaultStudentId();
@@ -488,6 +491,7 @@ function sidebar(r) {
   return el('aside', { class: 'sidebar' },
     el('div', { class: 'brand' }, el('div', { class: 'brandmark' }, icon('leaf')), el('div', {}, el('div', { class: 'brandname' }, '逐梦'), el('div', { class: 'brand-en' }, 'CUSTOMER CENTER V2'))),
     el('nav', { class: 'side-nav', 'aria-label': '主导航' },
+      link([icon('image'),'作品与点评总表'],'worklist',r.view==='worklist'?'active':''),
       link([icon('people'), '学员档案'], 'student/' + (r.studentId || defaultStudentId()), r.view === 'student' ? 'active' : ''),
       link([icon('spark'), '点评工作台'], 'review/' + (r.studentId || defaultStudentId()), r.view === 'review' ? 'active' : ''),
       link([icon('tasks'), '草稿看板', el('span', { class: 'badge-count' }, String(overlay.drafts.filter(d => d.status === '待审').length || ''))], 'drafts', r.view === 'drafts' ? 'active' : '')),
@@ -798,6 +802,7 @@ function render() {
   let content;
   if (r.view === 'review') content = reviewPage(r);
   else if (r.view === 'drafts') content = draftsPage();
+  else if(r.view==='worklist')content=crmWorksPage();
   else if(r.view==='followups')content=crmTasks();
   else if(r.view==='data')content=crmDataPage();
   else content = studentPage(r);
@@ -805,7 +810,7 @@ function render() {
     sidebar(r),
     el('div', { class: 'workspace' },
       el('header', { class: 'topbar' },
-        el('div', { class: 'breadcrumb' }, '逐梦刀画 / ' + (r.view === 'review' ? '点评工作台' : r.view === 'drafts' ? '草稿看板' : r.view==='followups'?'跟进待办':r.view==='data'?'备份恢复':'学员档案')),
+        el('div', { class: 'breadcrumb' }, '逐梦刀画 / ' + (r.view === 'review' ? '点评工作台' : r.view === 'drafts' ? '草稿看板' : r.view==='worklist'?'作品与点评总表':r.view==='followups'?'跟进待办':r.view==='data'?'备份恢复':'学员档案')),
         el('div', { class: 'top-actions' }, el('span', { class: 'demo-note' }, '数据源：' + DB.meta.source + ' · ' + DB.meta.month), btn('导出备份',()=>CRM.exportData(),'btn secondary small','book'))),
       storageWarning ? el('div', { class: 'storage-warning', role: 'status' }, storageWarning) : null,
       el('main', { class: 'main-content fade-in' }, content,
@@ -947,8 +952,34 @@ const CRM = (()=>{
  }
  function exportData(){const backup={app:'zhumeng-crm-backup',version:1,exportedAt:stamp(),baseline:'f0a58b7d12dc0e07b3e997f3bb6fbd9f4435ab35',overlay:normalized(clone(overlay))};
   const url=URL.createObjectURL(new Blob([JSON.stringify(backup,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='逐梦客户中心备份-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);return backup;}
- function workState(w){return w.critiques?.some(c=>c.source!=='ai-draft'&&c.source!=='diagnosis-confirmed'&&c.source!=='enterprise-review'||c.status==='已发送')?'已发布点评':w.critiques?.length?'草稿待审':'待点评';}
- return {clone,uid,stamp,normalized,students,transaction,checkedBackup,exportData,workState};
+ function workState(w){const managed=c=>['ai-draft','diagnosis-confirmed','enterprise-review'].includes(c.source);if(w.critiques?.some(c=>managed(c)&&c.status!=='已发送'))return '草稿待审';return w.critiques?.some(c=>!managed(c)||c.status==='已发送')?'已发布点评':'待点评';}
+ function localDay(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}
+ function dueState(f){return f.status==='已完成'?'已完成':f.due<localDay()?'逾期':f.due===localDay()?'今天':'未来';}
+ function receivedDay(w){return /^\d{4}-\d{2}-\d{2}/.test(w.receivedLocal||'')?w.receivedLocal.slice(0,10):'';}
+ function validReviewDate(text){
+  if(!text)return true;
+  if(!/^\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}(?::\d{2})?)?$/.test(text))return false;
+  const parsed=new Date(text.slice(0,10)+'T00:00:00Z');
+  if(!Number.isFinite(parsed.getTime())||parsed.toISOString().slice(0,10)!==text.slice(0,10))return false;
+  const time=text.slice(11).split(':').map(Number);return !time.length||!text.slice(11)||(time[0]<24&&time[1]<60&&(time.length<3||time[2]<60));
+ }
+ function importRows(rows,db,o){
+  const works=ZM.allWorks(db,o),people=students(db,o),seen=new Set();
+  return rows.map((row,index)=>{
+   const get=k=>typeof row[k]==='string'?row[k].trim():'';
+   const sid=get('学员编号'),wid=get('作品编号'),text=get('点评正文'),source=get('点评来源'),date=get('原点评时间'),reviewer=get('核对人');
+   const st=people.find(s=>s.id===sid),work=works.find(w=>w.id===wid);let problem='';
+   if(!st)problem='学员编号不存在';else if(!work)problem='作品编号不存在';else if(work.studentId!==sid)problem='作品不属于该学员';
+   else if(!text||text.length>10000)problem='点评正文为空或超过10000字';else if(!source||source.length>100)problem='请填写100字以内的来源';else if(!reviewer||reviewer.length>80)problem='请填写80字以内的核对人';
+   else if(!validReviewDate(date))problem='原点评时间请用有效的YYYY-MM-DD或YYYY-MM-DD HH:mm';
+   const key=JSON.stringify([wid,text]);
+   if(!problem&&(seen.has(key)||o.drafts.some(d=>d.workId===wid&&d.text.trim()===text)||db.critiques.some(d=>d.workId===wid&&d.text.trim()===text)))problem='重复点评，已跳过';
+   if(!problem)seen.add(key);
+   return {row:index+2,studentId:sid,workId:wid,text,sourceName:source,commentedLocal:date.replace(' ','T'),reviewer,
+    studentName:st?.name||sid,workTitle:work?.title||work?.task||wid,problem,valid:!problem};
+  });
+ }
+ return {clone,uid,stamp,normalized,students,transaction,checkedBackup,exportData,workState,localDay,dueState,receivedDay,importRows};
 })();
 
 function crmField(label,type='text',value='',options={}){
@@ -981,7 +1012,7 @@ function crmIntake(st,existing){
  const ownership=el('input',{type:'checkbox','aria-label':'确认作品归属'});
  const save=btn('保存作品',()=>crmRun(m,()=>{
   if(preparing)throw Error('图片正在处理');if(!encoded)throw Error('请先选择作品图片');if(!task.input.value.trim())throw Error('请填写课程或任务');if(!ownership.checked)throw Error('请确认作品归属');
-  let id=existing?.id;CRM.transaction(o=>{const values={image:encoded,task:task.input.value.trim(),title:'《'+task.input.value.trim()+'》',receivedLocal:received.input.value,studentName:st.name};
+  let id=existing?.id;CRM.transaction(o=>{const values={image:encoded,task:task.input.value.trim(),title:'《'+task.input.value.trim()+'》',receivedLocal:received.input.value,studentName:st.name,dateText:received.input.value?received.input.value.replace('T',' '):'收图时间未记录'};
    if(existing){const w=o.works.find(w=>w.id===existing.id);if(!w)throw Error('历史档案图不覆盖，请登记新作品');Object.assign(w,values);}
    else {id=CRM.uid('w');o.works.push({id,studentId:st.id,source:'crm-intake',...values,collectedAt:CRM.stamp(),dateText:received.input.value?received.input.value.replace('T',' '):'收图时间未记录',sortKey:1e8+Date.now(),page:1,part:1});}
   });m.close();go('student/'+st.id+'/works');render();toast('图片与作品信息已归档，尚未录入点评。');
@@ -1002,24 +1033,28 @@ function crmReview(st,work,existing){
 }
 function crmReviewPanel(st,work){return el('section',{class:'crm-band'},el('h3',{},'企业点评归档'),el('div',{class:'row wrap'},btn('录入企业已有点评',()=>crmReview(st,work),'btn','book'),
  work.source==='crm-intake'?btn('补充 / 更换作品图片',()=>crmIntake(st,work),'btn secondary','image'):null,btn('记录后续跟进',()=>crmFollowup(st),'btn secondary','tasks')));}
-function crmFollowup(st){
- const m=crmModal('新增跟进记录');const content=crmField('沟通记录','textarea','',{max:3000});const action=crmField('下一步行动','text','',{max:1000});const owner=crmField('负责人','text',st.owner||'',{max:80});const due=crmField('跟进日期','date','');
- const status=el('select',{'aria-label':'跟进状态'},...['待联系','待收图','待点评','待复练反馈'].map(s=>el('option',{value:s},s)));
+function crmFollowup(st,existing){
+ const m=crmModal(existing?'修改跟进计划':'新增跟进记录');const content=crmField('沟通记录','textarea',existing?.content||'',{max:3000});const action=crmField('下一步行动','text',existing?.action||'',{max:1000});const owner=crmField('负责人','text',existing?.owner||st.owner||'',{max:80});const due=crmField('跟进日期','date',existing?.due||'');
+ const status=el('select',{'aria-label':'跟进状态'},...['待联系','待收图','待点评','待复练反馈','已完成'].map(s=>el('option',{value:s,selected:s===(existing?.status||'待联系')},s)));
  m.body.append(el('p',{},st.name),content.wrap,action.wrap,owner.wrap,due.wrap,status,el('div',{class:'row wrap'},btn('取消',m.close,'btn secondary'),btn('保存跟进',()=>crmRun(m,()=>{
   if(!content.input.value.trim()||!action.input.value.trim()||!owner.input.value.trim()||!due.input.value)throw Error('请填写沟通、行动、负责人和日期');
-  CRM.transaction(o=>o.followups.unshift({id:CRM.uid('f'),studentId:st.id,content:content.input.value.trim(),action:action.input.value.trim(),owner:owner.input.value.trim(),due:due.input.value,status:status.value,createdAt:CRM.stamp()}));
+  CRM.transaction(o=>{const values={content:content.input.value.trim(),action:action.input.value.trim(),owner:owner.input.value.trim(),due:due.input.value,status:status.value};
+   if(existing){const f=o.followups.find(f=>f.id===existing.id&&f.studentId===st.id);if(!f)throw Error('跟进记录不存在');f.revisions=[...(f.revisions||[]),{content:f.content,action:f.action,owner:f.owner,due:f.due,status:f.status,time:CRM.stamp()}];Object.assign(f,values,{updatedAt:CRM.stamp(),completedAt:values.status==='已完成'?(f.completedAt||CRM.stamp()):null});}
+   else o.followups.unshift({id:CRM.uid('f'),studentId:st.id,...values,createdAt:CRM.stamp(),completedAt:values.status==='已完成'?CRM.stamp():null});
+  });
   m.close();render();toast('跟进记录已保存。');
  }))));
 }
-let crmTaskFilter='未完成',crmOwnerFilter='';
+let crmTaskFilter='未完成',crmOwnerFilter='',crmDueFilter='全部';
 function crmTasks(sid){
  const all=(overlay.followups||[]).filter(f=>!sid||f.studentId===sid);
  const owner=el('input',{'aria-label':'筛选负责人',placeholder:'负责人',value:crmOwnerFilter,onchange:e=>{crmOwnerFilter=e.target.value;render();}});
  const status=el('select',{'aria-label':'筛选跟进状态',onchange:e=>{crmTaskFilter=e.target.value;render();}},...['未完成','全部','待联系','待收图','待点评','待复练反馈','已完成'].map(s=>el('option',{value:s,selected:s===crmTaskFilter},s)));
- const rows=all.filter(f=>(crmTaskFilter==='全部'||crmTaskFilter==='未完成'&&f.status!=='已完成'||f.status===crmTaskFilter)&&f.owner.includes(crmOwnerFilter)).sort((a,b)=>a.due.localeCompare(b.due));
- return el('section',{class:'crm-band'},el('h2',{},sid?'跟进记录与待办':'服务跟进待办'),el('div',{class:'row wrap'},status,owner),
- ...rows.map(f=>el('article',{class:'crm-task'},el('div',{class:'row between'},el('strong',{},student(f.studentId)?.name+' ｜ '+f.status),el('span',{class:'small'},f.due+' ｜ '+f.owner)),
- el('p',{},f.content),el('p',{},'下一步：'+f.action),el('div',{class:'row wrap'},link('查看学员','student/'+f.studentId),f.status!=='已完成'?btn('标记完成',()=>{try{CRM.transaction(o=>{const row=o.followups.find(x=>x.id===f.id);row.status='已完成';row.completedAt=CRM.stamp();});render();}catch(e){toast(e.message);}},'btn secondary small','check'):el('span',{class:'small'},'完成于 '+f.completedAt)))) ,!rows.length?el('p',{class:'hint'},'没有符合条件的跟进事项。'):null);
+ const urgency=el('select',{'aria-label':'筛选到期情况',onchange:e=>{crmDueFilter=e.target.value;render();}},...['全部','逾期','今天','未来'].map(s=>el('option',{value:s,selected:s===crmDueFilter},s)));
+ const rows=all.filter(f=>(crmTaskFilter==='全部'||crmTaskFilter==='未完成'&&f.status!=='已完成'||f.status===crmTaskFilter)&&f.owner.includes(crmOwnerFilter)&&(crmDueFilter==='全部'||CRM.dueState(f)===crmDueFilter)).sort((a,b)=>a.due.localeCompare(b.due));
+ return el('section',{class:'crm-band'},el('h2',{},sid?'跟进记录与待办':'服务跟进待办'),el('p',{class:'crm-summary'},'逾期 '+all.filter(f=>CRM.dueState(f)==='逾期').length+' 项 ｜ 今天 '+all.filter(f=>CRM.dueState(f)==='今天').length+' 项 ｜ 未完成 '+all.filter(f=>f.status!=='已完成').length+' 项'),el('div',{class:'row wrap'},status,urgency,owner),
+ ...rows.map(f=>el('article',{class:'crm-task'+(CRM.dueState(f)==='逾期'?' overdue':'')},el('div',{class:'row between'},el('strong',{},student(f.studentId)?.name+' ｜ '+f.status),el('span',{class:'small'},f.due+' ｜ '+f.owner+' ｜ '+CRM.dueState(f))),
+ el('p',{},f.content),el('p',{},'下一步：'+f.action),el('div',{class:'row wrap'},link('查看学员','student/'+f.studentId),btn('修改计划',()=>crmFollowup(student(f.studentId),f),'btn secondary small','tasks'),f.status!=='已完成'?btn('标记完成',()=>{try{CRM.transaction(o=>{const row=o.followups.find(x=>x.id===f.id);row.revisions=[...(row.revisions||[]),{status:row.status,due:row.due,time:CRM.stamp()}];row.status='已完成';row.completedAt=CRM.stamp();});render();}catch(e){toast(e.message);}},'btn secondary small','check'):el('span',{class:'small'},'完成于 '+f.completedAt)))) ,!rows.length?el('p',{class:'hint'},'没有符合条件的跟进事项。'):null);
 }
 function crmDataPage(){
  const status=el('p',{role:'status',class:'hint'});const input=el('input',{type:'file',accept:'.json,application/json','aria-label':'选择客户中心备份'});
@@ -1034,7 +1069,81 @@ function crmDataPage(){
  el('p',{class:'hint'},'诊断服务的原始响应与API凭证不在此备份中；跨电脑恢复后，诊断确认稿需在原记录可用时重新核对。企业点评与跟进记录可以独立恢复。'));
 }
 
-if (!location.hash) history.replaceState(null, '', '#/student/' + defaultStudentId());
+let crmWorkFilter={query:'',status:'全部',group:'全部',owner:'',from:'',to:'',page:1};
+function crmWorkRows(){return CRM.students(DB,overlay).flatMap(st=>ZM.worksOf(DB,st.id,overlay,true).map(w=>({...w,student:st,state:CRM.workState(w)})));}
+function crmWorksPage(){
+ const all=crmWorkRows(),f=crmWorkFilter;
+ const rows=all.filter(w=>(f.status==='全部'||f.status===w.state)&&(f.group==='全部'||w.student.group===f.group)&&(!f.owner||String(w.student.owner||'').includes(f.owner))&&
+  (!f.query||[w.student.name,w.student.wechat,w.title,w.task,w.course,w.id,w.studentId].join(' ').toLowerCase().includes(f.query.toLowerCase()))&&
+  (!f.from||CRM.receivedDay(w)&&CRM.receivedDay(w)>=f.from)&&(!f.to||CRM.receivedDay(w)&&CRM.receivedDay(w)<=f.to));
+ const size=20,pages=Math.max(1,Math.ceil(rows.length/size));f.page=Math.min(f.page,pages);
+ const set=(key,value)=>{f[key]=value;f.page=1;};
+ const search=crmField('搜索作品或学员','search',f.query,{placeholder:'姓名、昵称、任务或编号',oninput:e=>set('query',e.target.value)});
+ const state=el('select',{'aria-label':'筛选作品点评状态',onchange:e=>{set('status',e.target.value);render();}},...['全部','待点评','草稿待审','已发布点评'].map(s=>el('option',{value:s,selected:s===f.status},s)));
+ const groups=['全部',...new Set(CRM.students(DB,overlay).map(s=>s.group).filter(Boolean))];
+ const group=el('select',{'aria-label':'筛选班级',onchange:e=>{set('group',e.target.value);render();}},...groups.map(s=>el('option',{value:s,selected:s===f.group},s)));
+ const owner=crmField('服务老师筛选','text',f.owner,{oninput:e=>set('owner',e.target.value)});
+ const from=crmField('收图开始日期','date',f.from,{onchange:e=>set('from',e.target.value)}),to=crmField('收图结束日期','date',f.to,{onchange:e=>set('to',e.target.value)});
+ const panel=el('section',{class:'crm-workspace'},el('div',{class:'row between'},el('h1',{},'作品与点评总表'),el('div',{class:'row wrap'},btn('批量录入企业点评',crmImportDialog,'btn','book'),btn('导出归属对照表',crmExportWorkIndex,'btn secondary','book'))),
+  el('p',{class:'crm-summary'},'全部 '+all.length+' 幅 ｜ 待点评 '+all.filter(w=>w.state==='待点评').length+' 幅 ｜ 草稿待审 '+all.filter(w=>w.state==='草稿待审').length+' 幅 ｜ 已发布点评 '+all.filter(w=>w.state==='已发布点评').length+' 幅'),
+  el('details',{class:'crm-filter-details',open:matchMedia('(min-width:761px)').matches},el('summary',{},'筛选作品'),el('div',{class:'crm-filters'},search.wrap,el('label',{class:'crm-field'},el('span',{},'点评状态'),state),el('label',{class:'crm-field'},el('span',{},'班级'),group),owner.wrap,from.wrap,to.wrap,
+    el('div',{class:'row wrap'},btn('查询',()=>{if(f.from&&f.to&&f.from>f.to){toast('开始日期不能晚于结束日期');return;}render();},'btn secondary','search'),btn('清除筛选',()=>{crmWorkFilter={query:'',status:'全部',group:'全部',owner:'',from:'',to:'',page:1};render();},'btn secondary','reset')))),
+  el('p',{class:'hint'},'筛选结果 '+rows.length+' 幅。收图日期未记录的作品不会匹配日期范围。'));
+ const table=el('table',{class:'crm-work-table'},el('thead',{},el('tr',{},...['作品','学员 / 编号','课程或任务 / 编号','点评状态','实际收图时间','服务老师','处理'].map(t=>el('th',{},t)))));
+ const tbody=el('tbody',{});
+ for(const w of rows.slice((f.page-1)*size,f.page*size)){
+  tbody.append(el('tr',{},el('td',{},w.image?el('img',{src:w.image,alt:workTitle(w),class:'crm-thumb',loading:'eager'}):el('span',{class:'small'},'未归档图片')),
+   el('td',{},link(w.student.name,'student/'+w.studentId),el('small',{class:'crm-code'},w.studentId)),
+   el('td',{},el('strong',{},workTitle(w)),el('small',{class:'crm-code'},w.id)),el('td',{},pill(w.state,w.state==='已发布点评'?'green':'amber')),
+   el('td',{},w.receivedLocal?w.receivedLocal.replace('T',' '):'未记录'),el('td',{},w.student.owner||'未分配'),
+   el('td',{},el('div',{class:'row wrap'},link('处理作品','review/'+w.studentId+'/'+w.id,'textbtn'),btn('录入点评',()=>crmReview(w.student,w),'btn secondary small','book')))));
+ }
+ table.append(tbody);panel.append(el('div',{class:'crm-table-scroll'},table));
+ if(!rows.length)panel.append(el('p',{class:'hint'},'没有符合条件的作品。'));
+ panel.append(el('div',{class:'row between crm-pagination'},el('span',{class:'small'},'第 '+f.page+' / '+pages+' 页，每页20幅'),el('div',{class:'row wrap'},
+ btn('上一页',()=>{f.page--;render();},'btn secondary small','back'),btn('下一页',()=>{f.page++;render();},'btn secondary small','arrow'))));
+ const buttons=panel.querySelectorAll('.crm-pagination button');buttons[0].disabled=f.page<=1;buttons[1].disabled=f.page>=pages;
+ return panel;
+}
+function crmCsvDownload(rows,name){const cell=v=>{let t=String(v??'');if(/^[=+\-@\t\r]/.test(t))t="'"+t;return '"'+t.replaceAll('"','""')+'"';};const text='\ufeff'+rows.map(row=>row.map(cell).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob([text],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);}
+function crmExportWorkIndex(){crmCsvDownload([['学员编号','学员姓名','作品编号','课程或任务','点评状态'],...crmWorkRows().map(w=>[w.studentId,w.student.name,w.id,workTitle(w),w.state])],'作品归属对照表.csv');}
+function crmImportDialog(){
+ const m=crmModal('批量录入企业点评');m.body.classList.add('crm-import-modal');
+ const headers=['学员编号','作品编号','点评正文','点评来源','原点评时间','核对人'];
+ const template=btn('下载CSV模板',()=>crmCsvDownload([headers,...crmWorkRows().slice(0,3).map(w=>[w.studentId,w.id,'','企业点评系统','',''])],'企业点评导入模板.csv'),'btn secondary','book');
+ const file=el('input',{type:'file',accept:'.csv,text/csv','aria-label':'企业点评CSV文件'});
+ const preview=el('div',{class:'crm-import-preview'}),summary=el('p',{class:'hint',role:'status'});
+ const confirm=el('input',{type:'checkbox','aria-label':'确认批量点评归属'});
+ const selected=new Set();let rows=[],originalRows=[],busy=false;
+ const submit=btn('保存选中项为待审',()=>crmRun(m,()=>{
+  if(busy||!selected.size)throw Error('请先预览并选择有效记录');if(!confirm.checked)throw Error('请确认选中记录的学员、作品和原文归属');
+  const current=CRM.importRows(originalRows,DB,overlay),chosen=current.filter((r,index)=>selected.has(index));
+  if(chosen.some(r=>!r.valid))throw Error('记录已变化或已重复录入，请重新预览');
+  const batchId=CRM.uid('batch');CRM.transaction(o=>{for(const row of chosen)o.drafts.unshift({id:CRM.uid('enterprise'),studentId:row.studentId,workId:row.workId,
+   text:row.text,originalText:row.text,sourceName:row.sourceName,commentedLocal:row.commentedLocal,reviewer:row.reviewer,source:'enterprise-review',style:'企业批量导入',
+   status:'待审',createdAt:CRM.stamp(),praiseDims:[],improveDims:[],progressMode:'none',importBatchId:batchId,importRow:row.row,importFileName:file.files[0]?.name||''});});
+  m.close();go('drafts');render();toast('已导入 '+chosen.length+' 条待审点评，尚未发布。');
+ }),'btn');submit.disabled=true;
+ const load=btn('校验并预览',async()=>{
+  if(busy)return;busy=true;load.disabled=true;submit.disabled=true;confirm.checked=false;selected.clear();preview.replaceChildren();rows=[];originalRows=[];
+  try{
+   const input=file.files[0];if(!input||input.size>1024*1024)throw Error('请选择1MB以内的CSV文件');
+   const encoded=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result.split(',')[1]);reader.onerror=()=>reject(Error('文件读取失败'));reader.readAsDataURL(input);});
+   const result=await integrationApi('/api/crm/parse-csv',{file:encoded});originalRows=result.rows;rows=CRM.importRows(originalRows,DB,overlay);
+   const table=el('table',{class:'crm-import-table'},el('thead',{},el('tr',{},...['选择','CSV行','学员 / 作品','原点评','结果'].map(v=>el('th',{},v)))));const body=el('tbody',{});
+   rows.forEach((row,index)=>{const box=el('input',{type:'checkbox','aria-label':'选择第'+row.row+'行',disabled:!row.valid,onchange:e=>{if(e.target.checked)selected.add(index);else selected.delete(index);submit.disabled=!selected.size;confirm.checked=false;}});
+    body.append(el('tr',{},el('td',{},box),el('td',{},String(row.row)),el('td',{},row.studentName+' ｜ '+row.workTitle),el('td',{class:'crm-import-text'},row.text),el('td',{},row.problem||'有效，待选择')));});
+   table.append(body);preview.append(el('div',{class:'crm-table-scroll'},table));summary.textContent='共 '+rows.length+' 条，有效 '+rows.filter(r=>r.valid).length+' 条；无效或重复 '+rows.filter(r=>!r.valid).length+' 条。';m.error.textContent='';
+  }catch(e){m.error.textContent=e.message;summary.textContent='未导入任何记录。';}
+  finally{busy=false;load.disabled=false;}
+ },'btn secondary','search');
+ file.onchange=()=>{originalRows=[];rows=[];selected.clear();preview.replaceChildren();confirm.checked=false;submit.disabled=true;summary.textContent='文件已改变，请重新校验。';};
+ m.body.append(el('p',{},'使用学员编号与作品编号明确关联；原点评时间可空，其他列必填。'),el('div',{class:'row wrap'},template,btn('下载作品归属对照表',crmExportWorkIndex,'btn secondary','book')),file,load,summary,preview,
+ el('label',{class:'row'},confirm,el('span',{},'我已核对选中记录的学员、作品与点评原文')),el('div',{class:'row wrap'},btn('取消',m.close,'btn secondary'),submit));
+ if(!INTEGRATION_LOCAL){load.disabled=true;summary.textContent='批量CSV解析需要从本机启动入口打开客户中心。';}
+}
+
+if (!location.hash) history.replaceState(null, '', '#/worklist');
 integrationRefresh();
 </script>
 </body>
