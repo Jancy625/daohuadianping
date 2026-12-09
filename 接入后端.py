@@ -14,7 +14,7 @@ from urllib.parse import parse_qs, urlsplit
 from 诊断流程 import Workflow, REVIEW_KEYS, now, review_complete, save_json
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '2026.12.09-integrated-v1'
+VERSION = '2026.12.09-crm-v2'
 APP = 'zhumeng-integrated'
 
 
